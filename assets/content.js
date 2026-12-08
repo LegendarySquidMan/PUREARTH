@@ -1,0 +1,17 @@
+/* Edit these shared details and article cards as PUREARTH's content grows. */
+window.PUREARTH = {
+  contactEmail: 'info@purearth.ca',
+  location: 'Hamilton, Ontario, Canada',
+  categories: [
+    { id: 'diy', name: 'DIY Projects', file: 'diy-projects.html', number: 1, description: 'Step-by-step projects and tutorials.', introduction: 'Make something useful. Learn something lasting.', detail: 'A place for thoughtful projects, practical tutorials, and small improvements for your home and garden.', themes: ['Home & garden', 'Reuse & repair', 'Hands-on learning'] },
+    { id: 'wellness', name: 'Health & Wellness', file: 'health-wellness.html', number: 2, description: 'Natural health, mindful living, and personal well-being.', introduction: 'Make space for a more mindful everyday.', detail: 'Explore the connection between personal well-being, time in nature, and a considered approach to daily life.', themes: ['Mindful living', 'Time outdoors', 'Everyday well-being'] },
+    { id: 'self', name: 'Self-Sufficiency', file: 'self-sufficiency.html', number: 3, description: 'Skills, preparedness and resources for greater independence.', introduction: 'Grow your skills. Build your confidence.', detail: 'An introduction to the practical skills that help us use resources thoughtfully and feel more capable at home.', themes: ['Growing & preserving', 'Practical skills', 'Resourcefulness'] },
+    { id: 'technology', name: 'Sustainable Technology', file: 'sustainable-technology.html', number: 4, description: 'Innovations for a smarter future and healthier planet.', introduction: 'Understand the ideas shaping a lighter footprint.', detail: 'Clear introductions to the technologies and home improvements that connect innovation with environmental responsibility.', themes: ['Efficient homes', 'Clean energy', 'Thoughtful innovation'] }
+  ],
+  articles: [
+    { id: 'compost-tea', category: 'diy', title: 'Make Your Own Compost Tea', file: 'make-your-own-compost-tea.html', description: 'Explore a small-batch method, realistic nutrient expectations, and careful use on non-edible ornamental plants.', image: 'article-compost-tea-final.webp', imageWidth: 1584, imageHeight: 993, tags: ['compost', 'garden', 'soil'], featured: true },
+    { id: 'seasonal-eating', category: 'wellness', title: 'Eating with the Seasons: An Ontario Guide', file: 'eating-with-the-seasons-ontario.html', description: 'Explore Ontario produce, plan flexible meals, store food thoughtfully, and reduce everyday household food waste.', image: 'article-seasonal-eating-final.webp', imageWidth: 1586, imageHeight: 992, tags: ['seasonal', 'Ontario', 'Hamilton', 'food', 'produce', 'meals', 'waste'], featured: true },
+    { id: 'preserves', category: 'self', title: 'Make Your Own Preserves', file: 'make-your-own-preserves.html', description: 'Make the most of a garden harvest with freezing, tested jams and pickles, safe canning, and thoughtful storage.', image: 'article-preserves-final.webp', imageWidth: 1586, imageHeight: 992, tags: ['food', 'canning', 'preserving', 'harvest'], featured: true },
+    { id: 'home-solar', category: 'technology', title: 'Is Solar Right for Your Home?', file: 'is-solar-right-for-your-home.html', description: 'Assess your roof, shade and electricity use, understand Ontario options, and prepare to compare written solar quotes.', image: 'article-home-solar-final.webp', imageWidth: 1586, imageHeight: 992, tags: ['solar', 'energy', 'technology', 'roof', 'shade', 'Ontario', 'Hamilton'], featured: true }
+  ]
+};
